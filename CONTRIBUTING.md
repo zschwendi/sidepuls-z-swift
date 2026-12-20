@@ -38,4 +38,6 @@ Never commit agent transcripts, `latest.json`, JSONL event logs, local paths, cr
 
 ## Licensing
 
-By contributing, you agree that your contribution is licensed under the repository's MIT License. Preserve upstream notices and attribution.
+Submit new original SidePulse Z contributions under the
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Preserve the upstream
+SidePulse MIT notice and all third-party attributions.

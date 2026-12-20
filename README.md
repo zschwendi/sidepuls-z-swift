@@ -1,7 +1,7 @@
 # SidePulse Z
 
 [![Build](https://github.com/zschwendi/sidepuls-z-swift/actions/workflows/build.yml/badge.svg)](https://github.com/zschwendi/sidepuls-z-swift/actions/workflows/build.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-7c3aed.svg)](LICENSE)
+[![SidePulse Z: MITNC-1.0](https://img.shields.io/badge/SidePulse_Z-MITNC--1.0-7c3aed.svg)](LICENSE)
 
 SidePulse Z is a native macOS app for seeing what your AI coding agents are doing. It was made for [SidePulse](https://sidepulse.io) products, so agent states can appear on the lights beside your screen. You do not need the hardware: the menu bar and Agent Hub work on their own. It runs locally and does not require a SidePulse account. SidePulse Z is an independent community project, not an official InteliWEAR app.
 
@@ -77,7 +77,7 @@ left running.
 
 - [Contributing](CONTRIBUTING.md)
 - [Security](SECURITY.md)
-- [MIT License](LICENSE)
+- [MIT + NO CLAUDE License (MITNC-1.0) for original Zephyr Studios LLC contributions and MIT for upstream SidePulse](LICENSE)
 - [Upstream attribution](NOTICE)
 
 SidePulse hardware, its LED format, and the original SidePulse software were created by [Peter Kuhar / InteliWEAR](https://github.com/inteliwear/sidepulse).
